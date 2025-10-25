@@ -1,28 +1,34 @@
-import 'package:expense_tracker_provider_new/screens/add_edit_screen.dart';
-import 'package:expense_tracker_provider_new/screens/transaction_list_screen.dart';
+// lib/main.dart
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'providers/transaction_provider.dart';
+import 'providers/artifact_provider.dart';
+import 'screens/home_screen.dart';
+import 'screens/artifact_list_screen.dart';
+import 'screens/met_gallery_screen.dart';
 
 void main() {
   runApp(
     ChangeNotifierProvider(
-      create: (context) => TransactionProvider(),
-      child: const MyApp(),
+      create: (_) => ArtifactProvider(),
+      child: const ArtifactApp(),
     ),
   );
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class ArtifactApp extends StatelessWidget {
+  const ArtifactApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Expense Tracker',
-      initialRoute: '/', // ✅ หน้าแรก
+      debugShowCheckedModeBanner: false,
+      title: 'Historical Artifacts',
+      theme: ThemeData(primarySwatch: Colors.brown),
+      initialRoute: '/home',
       routes: {
-        '/': (context) => const TransactionListScreen(),
-        AddEditScreen.routeName: (context) => const AddEditScreen(),
+        '/home': (context) => const HomeScreen(),
+        '/artifactList': (context) => const ArtifactListScreen(),
+        '/met': (context) => const MetGalleryScreen(),
       },
     );
   }
