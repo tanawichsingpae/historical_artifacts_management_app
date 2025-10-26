@@ -36,7 +36,7 @@ class _AddArtifactScreenState extends State<AddArtifactScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('เพิ่มโบราณวัตถุ'),
-        backgroundColor: Colors.brown, // 👈 ขอบบนเป็นสีน้ำตาล
+        backgroundColor: Colors.brown,
       ),
       body: Padding(
         padding: const EdgeInsets.all(16),
@@ -69,8 +69,8 @@ class _AddArtifactScreenState extends State<AddArtifactScreen> {
               ElevatedButton(
                 onPressed: _save,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.brown, // 👈 สีพื้นหลังปุ่ม
-                  foregroundColor: Colors.white, // 👈 สีข้อความในปุ่ม
+                  backgroundColor: Colors.brown,
+                  foregroundColor: Colors.white,
                   padding: const EdgeInsets.symmetric(vertical: 14),
                   textStyle: const TextStyle(fontSize: 16),
                 ),

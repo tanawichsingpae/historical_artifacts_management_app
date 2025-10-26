@@ -47,7 +47,7 @@ class _EditArtifactScreenState extends State<EditArtifactScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('แก้ไขโบราณวัตถุ'),
-        backgroundColor: Colors.brown, // 👈 ขอบบนเป็นสีน้ำตาล
+        backgroundColor: Colors.brown,
       ),
       body: Padding(
         padding: const EdgeInsets.all(16),
@@ -64,8 +64,8 @@ class _EditArtifactScreenState extends State<EditArtifactScreen> {
               ElevatedButton(
                 onPressed: _save,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.brown, // 👈 สีพื้นหลังปุ่ม
-                  foregroundColor: Colors.white, // 👈 สีข้อความในปุ่ม
+                  backgroundColor: Colors.brown,
+                  foregroundColor: Colors.white,
                   padding: const EdgeInsets.symmetric(vertical: 14),
                   textStyle: const TextStyle(fontSize: 16),
                 ),

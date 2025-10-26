@@ -1,4 +1,3 @@
-// lib/screens/artifact_list_screen.dart
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../providers/artifact_provider.dart';
@@ -20,7 +19,6 @@ class ArtifactListScreen extends StatelessWidget {
         leading: IconButton(
           icon: const Icon(Icons.arrow_back, color: Colors.white),
           onPressed: () {
-            // กลับไปหน้า Home
             Navigator.pushReplacementNamed(context, '/home');
           },
         ),

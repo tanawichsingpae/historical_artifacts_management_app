@@ -41,7 +41,7 @@ class ArtifactDetailScreen extends StatelessWidget {
                   label: const Text('แก้ไข', style: TextStyle(color: Colors.white)),
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.orange[700],
-                    foregroundColor: Colors.white, // สีข้อความและไอคอนเมื่อ hover หรือกด
+                    foregroundColor: Colors.white,
                   ),
                   onPressed: () {
                     Navigator.push(
